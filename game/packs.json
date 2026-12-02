@@ -1,41 +1,41 @@
 {
   "main": {
     "file": "index.pck",
-    "bytes": 11350400
+    "bytes": 11317884
   },
   "packs": [
     {
       "name": "art-core",
-      "file": "packs/art-core-30e62a94d20871ad.pck",
-      "hash": "30e62a94d20871ad",
-      "bytes": 14223380,
+      "file": "packs/art-core-5415cab440449f22.pck",
+      "hash": "5415cab440449f22",
+      "bytes": 14179548,
       "blocking": true
     },
     {
       "name": "mines",
-      "file": "packs/mines-69dabce396cd57cb.pck",
-      "hash": "69dabce396cd57cb",
+      "file": "packs/mines-7619ba78c3ebefa4.pck",
+      "hash": "7619ba78c3ebefa4",
       "bytes": 5427068,
       "blocking": false
     },
     {
       "name": "doll",
-      "file": "packs/doll-f95daab0b41c6f63.pck",
-      "hash": "f95daab0b41c6f63",
+      "file": "packs/doll-1c9448b57ad96c08.pck",
+      "hash": "1c9448b57ad96c08",
       "bytes": 5443012,
       "blocking": false
     },
     {
       "name": "music",
-      "file": "packs/music-66da3dc708c2ba1b.pck",
-      "hash": "66da3dc708c2ba1b",
+      "file": "packs/music-f68c029ef7ea59a9.pck",
+      "hash": "f68c029ef7ea59a9",
       "bytes": 3261404,
       "blocking": false
     },
     {
       "name": "rare",
-      "file": "packs/rare-2afbaf5cef7a6986.pck",
-      "hash": "2afbaf5cef7a6986",
+      "file": "packs/rare-0f3b0b7d95e59df3.pck",
+      "hash": "0f3b0b7d95e59df3",
       "bytes": 551048,
       "blocking": false
     }
