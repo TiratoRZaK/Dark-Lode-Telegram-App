@@ -1,14 +1,14 @@
 {
   "main": {
     "file": "index.pck",
-    "bytes": 11331020
+    "bytes": 11332748
   },
   "packs": [
     {
       "name": "art-core",
-      "file": "packs/art-core-5415cab440449f22.pck",
-      "hash": "5415cab440449f22",
-      "bytes": 14179548,
+      "file": "packs/art-core-3237b7db0b68e9bd.pck",
+      "hash": "3237b7db0b68e9bd",
+      "bytes": 14179804,
       "blocking": true
     },
     {
@@ -27,8 +27,8 @@
     },
     {
       "name": "music",
-      "file": "packs/music-f68c029ef7ea59a9.pck",
-      "hash": "f68c029ef7ea59a9",
+      "file": "packs/music-e23d452b0a201bcc.pck",
+      "hash": "e23d452b0a201bcc",
       "bytes": 3261404,
       "blocking": false
     },
