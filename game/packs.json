@@ -1,14 +1,14 @@
 {
   "main": {
     "file": "index.pck",
-    "bytes": 11434576
+    "bytes": 11475496
   },
   "packs": [
     {
       "name": "art-core",
-      "file": "packs/art-core-951aa41f3a92c4cb.pck",
-      "hash": "951aa41f3a92c4cb",
-      "bytes": 14439808,
+      "file": "packs/art-core-c781ef63e69f87b6.pck",
+      "hash": "c781ef63e69f87b6",
+      "bytes": 14475000,
       "blocking": true
     },
     {
@@ -20,9 +20,9 @@
     },
     {
       "name": "doll",
-      "file": "packs/doll-1c9448b57ad96c08.pck",
-      "hash": "1c9448b57ad96c08",
-      "bytes": 5443012,
+      "file": "packs/doll-bbebbe701ed05cd8.pck",
+      "hash": "bbebbe701ed05cd8",
+      "bytes": 5459960,
       "blocking": false
     },
     {
