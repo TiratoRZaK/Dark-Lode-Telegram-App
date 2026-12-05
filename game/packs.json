@@ -1,14 +1,14 @@
 {
   "main": {
     "file": "index.pck",
-    "bytes": 11535496
+    "bytes": 11545816
   },
   "packs": [
     {
       "name": "art-core",
-      "file": "packs/art-core-5de2ff2a6d648f3a.pck",
-      "hash": "5de2ff2a6d648f3a",
-      "bytes": 14612432,
+      "file": "packs/art-core-a2df415dff942897.pck",
+      "hash": "a2df415dff942897",
+      "bytes": 14646424,
       "blocking": true
     },
     {
