@@ -1,11 +1,11 @@
 {
   "name": "Тёмная жила",
-  "version": "20261210-034251",
-  "built_at": "2026-12-10T03:42:51",
-  "commit": "065a47cf",
-  "pck_bytes": 11714572,
+  "version": "20261210-175817",
+  "built_at": "2026-12-10T17:58:17",
+  "commit": "0732d341",
+  "pck_bytes": 11795784,
   "game_hashes": {
     "index.wasm": "fc74679e3b97f768",
-    "index.pck": "e1a388c516ef4ba6"
+    "index.pck": "43c0b1944e85b4e9"
   }
 }
